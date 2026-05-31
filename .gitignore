@@ -1,0 +1,7 @@
+vendor/
+database.sqlite
+.DS_Store
+*.phpstorm.meta.php
+_ide_helper.php
+.env
+.env.local
